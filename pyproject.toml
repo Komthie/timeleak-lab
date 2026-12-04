@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timeleak-lab"
+version = "0.1.0"
+description = "Laboratório didático para detectar e entender vazamentos de tempo (timing side-channels)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+plot = ["matplotlib"]
+
+[project.scripts]
+timeleak = "timeleak.cli:main"
+
+[tool.setuptools]
+packages = ["timeleak"]
