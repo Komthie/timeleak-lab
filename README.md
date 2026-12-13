@@ -56,7 +56,7 @@ Quanto mais bytes do palpite estão corretos, mais a função demora. Testando t
 Requer Python 3.9+.
 
 ```bash
-git clone https://github.com/<seu-usuario>/timeleak-lab.git
+git clone https://github.com/komthie/timeleak-lab.git
 cd timeleak-lab
 
 # opcional: só para gerar histogramas
